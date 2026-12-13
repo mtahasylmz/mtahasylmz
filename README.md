@@ -1,13 +1,7 @@
 ### Taha Söylemez
 
-Backend and infrastructure engineer in Istanbul. Computer Engineering at Boğaziçi University, graduating January 2027.
+Software engineer in Istanbul. Computer Engineering at Boğaziçi University, graduating January 2027. Open to full-time roles.
 
-I run [bosphorify](https://bosphorify.com), a small mobile game studio, with two friends. Our games:
-
-- **Wizard Pop**: a marble shooter. [App Store](https://apps.apple.com/app/id6835118923) · [Google Play](https://play.google.com/store/apps/details?id=com.bosphorify.wizardpop)
-- **Townkit**: a cozy town builder. [Google Play](https://play.google.com/store/apps/details?id=com.bosphorify.townkit)
-- **Paper Years**: a hand-drawn runner.
-
-Most of that code is private. The public repos below are tools I built along the way.
+Building at [bosphorify](https://github.com/bosphorify) with two friends. Most of what I write lives in private repos; the pinned ones below are public.
 
 [tahasoylemez.com](https://tahasoylemez.com)
